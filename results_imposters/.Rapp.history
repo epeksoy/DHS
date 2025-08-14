@@ -1,0 +1,2 @@
+load("/Users/epeksoy/Downloads/results_imposters/imposters_result_wurzburg.rds")
+load("/Users/epeksoy/Desktop/CORPORA/stylo_femalequixote/results_imposters/imposters_result_delta.rds")
